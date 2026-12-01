@@ -1,6 +1,6 @@
-# JavaAssembly
+# JavAssembly
 
-JavaAssembly compila arquivos `.jvs` para programas Linux x86-64 ou Windows x86-64.
+JavAssembly compila arquivos `.jvs` para programas Linux x86-64 ou Windows x86-64.
 O frontend, a IR e as otimizações são compartilhados; o destino é escolhido na compilação.
 
 ## Documentação
@@ -34,9 +34,9 @@ Para usar o pacote publicado em uma Release, instale:
 
 O ZIP da Release já contém `javassembly.jar` e as bibliotecas da linguagem. Portanto,
 `javac` e o JDK não são necessários para instalar ou usar esse pacote. O JDK é necessário
-somente se você for compilar o JavaAssembly a partir do código-fonte.
+somente se você for compilar o JavAssembly a partir do código-fonte.
 
-## Baixar o JavaAssembly
+## Baixar o JavAssembly
 
 Abra [Releases](https://github.com/ThiagoLimaSanto/javassembly-language/releases/latest)
 e baixe o arquivo `javassembly-vX.Y.Z.zip`. Esse é o pacote pronto para instalar nos dois
@@ -61,7 +61,7 @@ nasm -v
 ld --version
 ```
 
-Se for compilar o JavaAssembly a partir do código-fonte, instale também o JDK:
+Se for compilar o JavAssembly a partir do código-fonte, instale também o JDK:
 
 ```bash
 sudo apt install openjdk-17-jdk
@@ -97,7 +97,7 @@ Depois use `jvsc -w`. O arquivo `.exe` gerado pode ser executado no Windows; no 
    winget install --id EclipseAdoptium.Temurin.17.JRE --exact
    ```
 
-   Para compilar o JavaAssembly a partir do código-fonte, instale o JDK no lugar do JRE.
+   Para compilar o JavAssembly a partir do código-fonte, instale o JDK no lugar do JRE.
    Consulte as [instruções oficiais do Eclipse Temurin](https://adoptium.net/installation/).
 
 2. Instale o NASM. Com WinGet:
@@ -181,7 +181,7 @@ arquivo e abra o PowerShell na pasta extraída. Execute:
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
 
-O instalador copia o JAR e a biblioteca padrão, e adiciona JavaAssembly ao `PATH` do
+O instalador copia o JAR e a biblioteca padrão, e adiciona JavAssembly ao `PATH` do
 usuário. Abra um terminal novo para usar `jvsc` e `jvs`. Não é necessário instalar o
 JDK ao usar uma Release; o Java Runtime, NASM e ferramentas de linkedição continuam
 necessários.

@@ -139,7 +139,7 @@ async function runMain(uri) {
   if (!target) return;
 
   const source = shellQuote(sourceFile);
-  const terminal = terminalFor(sourceFile, 'JavaAssembly: Run');
+  const terminal = terminalFor(sourceFile, 'JavAssembly: Run');
   const command = process.platform === 'win32'
     ? `& jvsc ${target} ${source}; if ($LASTEXITCODE -eq 0) { & jvs ${target} ${source} }`
     : `jvsc ${target} ${source} && jvs ${target} ${source}`;
@@ -158,7 +158,7 @@ async function debugMain(uri) {
     ? path.join(root, 'out', 'windows-x64')
     : path.join(root, 'out');
   const executable = path.join(outputDirectory, baseName + (isWindowsTarget ? '.exe' : ''));
-  const terminal = terminalFor(sourceFile, 'JavaAssembly: Debug (GDB)');
+  const terminal = terminalFor(sourceFile, 'JavAssembly: Debug (GDB)');
   const source = shellQuote(sourceFile);
   const program = shellQuote(executable);
   const command = process.platform === 'win32'

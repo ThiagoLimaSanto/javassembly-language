@@ -1,6 +1,6 @@
-# JavaAssembly Language Support
+# JavAssembly Language Support
 
-Suporte básico da linguagem JavaAssembly (`.jvs`) para o Visual Studio Code.
+Suporte básico da linguagem JavAssembly (`.jvs`) para o Visual Studio Code.
 
 ## Recursos
 

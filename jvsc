@@ -37,7 +37,7 @@ else
     exit 1
 fi
 if [[ ! -d "$repo_root/lib" ]]; then
-    printf 'Erro: a pasta de bibliotecas não foi encontrada em %s/lib. Reinstale o JavaAssembly.\n' "$repo_root" >&2
+    printf 'Erro: a pasta de bibliotecas não foi encontrada em %s/lib. Reinstale o JavAssembly.\n' "$repo_root" >&2
     exit 1
 fi
 

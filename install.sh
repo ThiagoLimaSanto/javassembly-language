@@ -43,7 +43,7 @@ if [[ "${1:-}" == "--system" ]]; then
         fi
     done
 
-    printf 'JavaAssembly instalado globalmente em: %s\n' "$install_root"
+    printf 'JavAssembly instalado globalmente em: %s\n' "$install_root"
     printf 'Comandos disponíveis em: %s\n' "$bin_dir"
     printf 'Abra um novo terminal e use jvsc e jvs de qualquer pasta.\n'
     exit 0
@@ -66,12 +66,12 @@ install -m 755 "$repo_root/jvs" "$bin_dir/jvs"
 profile_file="${HOME}/.profile"
 path_line='export PATH="$HOME/.local/bin:$PATH"'
 if [[ -f "$profile_file" ]] && ! grep -Fq "$path_line" "$profile_file"; then
-    printf '\n# JavaAssembly command-line tools\n%s\n' "$path_line" >> "$profile_file"
+    printf '\n# JavAssembly command-line tools\n%s\n' "$path_line" >> "$profile_file"
 elif [[ ! -f "$profile_file" ]]; then
-    printf '# JavaAssembly command-line tools\n%s\n' "$path_line" > "$profile_file"
+    printf '# JavAssembly command-line tools\n%s\n' "$path_line" > "$profile_file"
 fi
 
-printf 'JavaAssembly instalado em: %s\n' "$install_root"
+printf 'JavAssembly instalado em: %s\n' "$install_root"
 printf 'Comandos instalados em: %s\n' "$bin_dir"
 printf 'Feche e abra o terminal, ou execute: source ~/.profile\n'
 printf 'Depois compile com: jvsc -l /caminho/para/Arquivo.jvs\n'

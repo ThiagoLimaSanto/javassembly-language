@@ -1,6 +1,6 @@
-# Guia da linguagem JavaAssembly
+# Guia da linguagem JavAssembly
 
-JavaAssembly usa arquivos `.jvs`. A sintaxe é inspirada em Java, mas não é compatível
+JavAssembly usa arquivos `.jvs`. A sintaxe é inspirada em Java, mas não é compatível
 com arquivos `.java`: operações aritméticas e comparações usam palavras-chave próprias.
 Este guia apresenta os recursos disponíveis e como compilar um programa.
 
@@ -230,7 +230,7 @@ printLn notas.getClass().getName();
 
 `Class` é um identificador de metadados mantido pelo runtime. Chamadas a `wait()`,
 `wait(long)`, `wait(long, int)`, `notify()` e `notifyAll()` são rejeitadas durante a
-análise semântica porque JavaAssembly ainda não implementa threads nem monitores.
+análise semântica porque JavAssembly ainda não implementa threads nem monitores.
 
 ## Tipos genéricos
 

@@ -39,5 +39,5 @@ if (($env:Path -split ";" | Where-Object { $_.TrimEnd("\") -ieq $installRoot.Tri
     $env:Path = "$installRoot;$env:Path"
 }
 
-Write-Host "JavaAssembly instalado em $installRoot"
+Write-Host "JavAssembly instalado em $installRoot"
 Write-Host "Abra um terminal novo e use: jvsc -w C:\caminho\Arquivo.jvs"

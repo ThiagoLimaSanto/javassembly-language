@@ -6,8 +6,6 @@ import pessoas.Pessoa;
 import pessoas.PessoaFisica;
 import pessoas.PessoaJuridica;
 import jvs.io.Scanner;
-import jvs.lang.Integer;
-import jvs.lang.Double;
 
 public class Main {
     private static func int lerInteiro(String mensagem, int minimo, int maximo) throws IOException {
@@ -16,10 +14,9 @@ public class Main {
 
         while (cmp.eq valido, False) {
             print mensagem;
-            String entrada = Scanner.readLine();
 
             try {
-                valor = Integer.parseInt(entrada);
+                valor = Scanner.readInt();
                 if (cmp.lt valor, minimo) {
                     printLn "";
                     printLn "Valor fora do intervalo permitido.";
@@ -29,7 +26,7 @@ public class Main {
                 } else {
                     valido = True;
                 }
-            } catch (NumberFormatException erro) {
+            } catch (InputMismatchException erro) {
                 printLn "";
                 printLn "Digite um número inteiro válido.";
             }
@@ -43,10 +40,9 @@ public class Main {
 
         while (cmp.eq valido, False) {
             print mensagem;
-            String entrada = Scanner.readLine();
 
             try {
-                valor = Double.parseDouble(entrada);
+                valor = Scanner.readDouble();
                 if (cmp.gt valor, 0.0) {
                     if (cmp.le valor, 1000000000.0) {
                         valido = True;
@@ -58,7 +54,7 @@ public class Main {
                     printLn "";
                     printLn "O valor precisa ser maior que zero.";
                 }
-            } catch (NumberFormatException erro) {
+            } catch (InputMismatchException erro) {
                 printLn "";
                 printLn "Digite um valor decimal válido.";
             }

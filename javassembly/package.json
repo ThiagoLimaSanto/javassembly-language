@@ -1,7 +1,7 @@
 {
   "name": "javassembly",
-  "displayName": "JavaAssembly",
-  "description": "Syntax highlighting and basic editor support for the JavaAssembly language (.jvs).",
+  "displayName": "JavAssembly",
+  "description": "Syntax highlighting and basic editor support for the JavAssembly language (.jvs).",
   "version": "0.0.1",
   "main": "./extension.js",
   "engines": {
@@ -28,11 +28,11 @@
     "commands": [
       {
         "command": "javassembly.runMain",
-        "title": "JavaAssembly: Run main"
+        "title": "JavAssembly: Run main"
       },
       {
         "command": "javassembly.debugMain",
-        "title": "JavaAssembly: Debug main (GDB)"
+        "title": "JavAssembly: Debug main (GDB)"
       }
     ]
   }
